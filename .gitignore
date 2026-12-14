@@ -1,0 +1,14 @@
+# settings of this computer
+/local.ps1
+# made by build.ps1 and package.ps1; based on files of the game and the Convergence, so not in the repository
+/build/
+/game/
+/lib/
+/发布/
+# private notes, extraction scripts and the offline map (its pictures come from the game)
+/说明.txt
+/analysis/
+/mkdef.py
+/web/
+/web_data.py
+__pycache__/

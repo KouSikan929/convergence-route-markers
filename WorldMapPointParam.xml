@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PARAMDEF XmlVersion="2">
+<ParamType>WORLD_MAP_POINT_PARAM_ST</ParamType>
+<Index>0</Index>
+<DataVersion>1</DataVersion>
+<BigEndian>False</BigEndian>
+<Unicode>True</Unicode>
+<FormatVersion>203</FormatVersion>
+<Fields>
+<Field Def="u8 disableParam_NT:1" />
+<Field Def="u8 disableParamReserve1:7" />
+<Field Def="dummy8 disableParamReserve2[3]" />
+<Field Def="u32 eventFlagId" />
+<Field Def="u32 distViewEventFlagId" />
+<Field Def="u16 iconId" />
+<Field Def="s16 bgmPlaceType" />
+<Field Def="u8 isAreaIcon:1" />
+<Field Def="u8 isOverrideDistViewMarkPos:1" />
+<Field Def="u8 isEnableNoText:1" />
+<Field Def="u8 pad3:5" />
+<Field Def="u8 areaNo_forDistViewMark" />
+<Field Def="u8 gridXNo_forDistViewMark" />
+<Field Def="u8 gridZNo_forDistViewMark" />
+<Field Def="u32 clearedEventFlagId" />
+<Field Def="u8 dispMask00:1" />
+<Field Def="u8 dispMask01:1" />
+<Field Def="u8 dispMask02:1" />
+<Field Def="u8 pad2_0:5" />
+<Field Def="dummy8 pad2[1]" />
+<Field Def="u16 distViewIconId" />
+<Field Def="f32 angle" />
+<Field Def="u8 areaNo" />
+<Field Def="u8 gridXNo" />
+<Field Def="u8 gridZNo" />
+<Field Def="dummy8 pad[1]" />
+<Field Def="f32 posX" />
+<Field Def="f32 posY" />
+<Field Def="f32 posZ" />
+<Field Def="s32 textId1" />
+<Field Def="u32 textEnableFlagId1" />
+<Field Def="u32 textDisableFlagId1" />
+<Field Def="s32 textId2" />
+<Field Def="u32 textEnableFlagId2" />
+<Field Def="u32 textDisableFlagId2" />
+<Field Def="s32 textId3" />
+<Field Def="u32 textEnableFlagId3" />
+<Field Def="u32 textDisableFlagId3" />
+<Field Def="s32 textId4" />
+<Field Def="u32 textEnableFlagId4" />
+<Field Def="u32 textDisableFlagId4" />
+<Field Def="s32 textId5" />
+<Field Def="u32 textEnableFlagId5" />
+<Field Def="u32 textDisableFlagId5" />
+<Field Def="s32 textId6" />
+<Field Def="u32 textEnableFlagId6" />
+<Field Def="u32 textDisableFlagId6" />
+<Field Def="s32 textId7" />
+<Field Def="u32 textEnableFlagId7" />
+<Field Def="u32 textDisableFlagId7" />
+<Field Def="s32 textId8" />
+<Field Def="u32 textEnableFlagId8" />
+<Field Def="u32 textDisableFlagId8" />
+<Field Def="u8 textType1" />
+<Field Def="u8 textType2" />
+<Field Def="u8 textType3" />
+<Field Def="u8 textType4" />
+<Field Def="u8 textType5" />
+<Field Def="u8 textType6" />
+<Field Def="u8 textType7" />
+<Field Def="u8 textType8" />
+<Field Def="s32 distViewId" />
+<Field Def="f32 posX_forDistViewMark" />
+<Field Def="f32 posY_forDistViewMark" />
+<Field Def="f32 posZ_forDistViewMark" />
+<Field Def="s32 distViewId1" />
+<Field Def="s32 distViewId2" />
+<Field Def="s32 distViewId3" />
+<Field Def="u8 dispMinZoomStep" />
+<Field Def="u8 selectMinZoomStep" />
+<Field Def="u8 entryFEType" />
+<Field Def="u8 unknown_0xb7" />
+<Field Def="u16 altIconId" />
+<Field Def="dummy8 pad4[6]" />
+<Field Def="s32 textEnableFlag2Id1" />
+<Field Def="s32 textEnableFlag2Id2" />
+<Field Def="s32 textEnableFlag2Id3" />
+<Field Def="s32 textEnableFlag2Id4" />
+<Field Def="s32 textEnableFlag2Id5" />
+<Field Def="s32 textEnableFlag2Id6" />
+<Field Def="s32 textEnableFlag2Id7" />
+<Field Def="s32 textEnableFlag2Id8" />
+<Field Def="s32 textDisableFlag2Id1" />
+<Field Def="s32 textDisableFlag2Id2" />
+<Field Def="s32 textDisableFlag2Id3" />
+<Field Def="s32 textDisableFlag2Id4" />
+<Field Def="s32 textDisableFlag2Id5" />
+<Field Def="s32 textDisableFlag2Id6" />
+<Field Def="s32 textDisableFlag2Id7" />
+<Field Def="s32 textDisableFlag2Id8" />
+</Fields>
+</PARAMDEF>
