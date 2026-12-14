@@ -6,6 +6,19 @@
 
 这是爱好者自制的，与法魂团队和 FromSoftware 无关。
 
+## 下载和安装
+
+**[下载 ConvergenceRouteMarkers.zip](https://github.com/KouSikan929/convergence-route-markers/raw/main/download/ConvergenceRouteMarkers.zip)**
+
+1. 先装好法魂 3.0.4.0，退出游戏
+2. 把压缩包全部解压出来，放哪里都行
+3. 双击 `双击安装.bat`，它会自动找到法魂，按回车开始安装
+4. 照常用 `Start_Convergence.bat` 启动游戏，存档不变
+
+卸载用 `双击卸载.bat`。法魂更新之前，先卸载。
+
+安装程序只用 Windows 自带的功能：读取你自己的法魂文件，加上标记后放进新的 `mod-class-routes` 文件夹，再登记到法魂的两个 me3 启动配置。法魂的 `mod` 文件夹不会改动。文件和 3.0.4.0 原版对不上时会提示并停下，不会改坏东西。
+
 ## 功能
 
 - 每个职业一种颜色：书本是引导书，圆圈数字是路线第 1～5 阶段，方块是防具，菱形是武器，彩色线段是路线，箭头指向下一站
@@ -17,21 +30,19 @@
 
 - 图标会避开赐福，最多偏离实际位置约 120 米，以文字里的地名为准
 - “满月女王套装”和“罗泽斯的斧”不会打钩
-- 会改 `regulation.bin`，不能和其他也改这个文件的 mod 同时生效
+- 和别的会改地图、赐福菜单或 `regulation.bin` 的 mod 一起用时，可能只有一个生效
 - 联机没有测试过
-- 法魂更新后需要重新生成
+- 只能用于 3.0.4.0，法魂更新后需要等新版
 
 ## 自己生成
 
-仓库里只有脚本和路线数据，没有游戏或法魂的文件。脚本从你自己安装的法魂里读取原文件，生成改好的版本。
+仓库里没有游戏或法魂的文件。脚本从你自己安装的法魂里读取原文件，生成改好的版本；下载包里的 `markers.patch` 只有新增的内容。
 
 需要：Windows、已安装的法魂 3.0.4.0、Python 3.10 以上、PowerShell 7、[SoulsFormats](https://github.com/soulsmods/SoulsFormatsNEXT)（自己编译，连同它依赖的 DLL 放进 `lib` 文件夹，清单见 `settings.ps1`）。
 
 1. 新建 `local.ps1`，按 `settings.ps1` 里的格式写上自己的路径
 2. 运行 `pwsh -File build.ps1`，它会生成文件并自动检查
-3. 退出游戏，双击 `安装.bat`。卸载用 `卸载.bat`
-
-安装时文件放在游戏目录的 `mod-class-routes` 文件夹里，并在法魂的两个 me3 配置里加一段，法魂的 `mod` 文件夹不会改动。`package.ps1` 可以把结果打成压缩包。
+3. 运行 `install.ps1` 直接装到自己的游戏（`-Remove` 卸载），或者运行 `pwsh -File package.ps1` 重新生成下载包
 
 | 文件 | 作用 |
 |---|---|
@@ -39,8 +50,11 @@
 | `gfx_icons.py` | 往地图界面文件里加图标 |
 | `points.py`、`pack.ps1` | 生成地图标记和文字 |
 | `menu.py`、`pack_menu.ps1` | 生成赐福菜单和开关脚本 |
+| `installer/` | 给玩家用的安装程序和补丁生成器 |
 | `verify.ps1`、`verify_menu.ps1`、`verify_menu.py` | 和法魂原文件对比，并模拟运行菜单和开关 |
 
 ## 致谢
+
+下载包里的 `libzstd.dll` 来自 [Zstandard](https://github.com/facebook/zstd)（BSD 许可，见 `LICENSE-zstd.txt`）。
 
 The Convergence 团队；SoulsFormats 和 me3 的作者。
