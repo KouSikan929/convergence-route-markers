@@ -14,3 +14,5 @@
 /web/
 /web_data.py
 __pycache__/
+# the zip unpacked for a test
+/download/*/

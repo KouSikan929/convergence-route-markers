@@ -2,9 +2,14 @@
 
 给《艾尔登法环》mod **法魂（The Convergence）3.0.4.0** 用的小插件：把 27 个职业引导书里的路线和装备标在游戏的世界地图上。目前只支持**简体中文**。
 
-*Map markers for The Convergence 3.0.4.0 (Elden Ring): the routes and items of all 27 class guides on the in-game world map, with an on/off menu at sites of grace. Simplified Chinese only.*
+*Map markers for The Convergence 3.0.4.0 (Elden Ring): the routes and items of all 27 class guides on the in-game world map, with an on/off menu at sites of grace. Simplified Chinese only. Works with version 3.0.4.0 only; marker positions may be inaccurate; a hobby project, future updates are not guaranteed.*
 
-这是爱好者自制的，与法魂团队和 FromSoftware 无关。
+> **使用前请看**
+> - **仅适用于法魂（The Convergence）3.0.4.0**，其他版本不能用
+> - **不保证位置准确**，标记仅供参考，以游戏内实际情况为准
+> - **个人兴趣制作，不保证后续更新**
+>
+> 与法魂团队和 FromSoftware 无关。
 
 ## 下载和安装
 
@@ -32,7 +37,6 @@
 - “满月女王套装”和“罗泽斯的斧”不会打钩
 - 和别的会改地图、赐福菜单或 `regulation.bin` 的 mod 一起用时，可能只有一个生效
 - 联机没有测试过
-- 只能用于 3.0.4.0，法魂更新后需要等新版
 
 ## 自己生成
 
